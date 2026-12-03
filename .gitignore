@@ -1,0 +1,13 @@
+# 游戏原始资源
+files/tank35/public/
+files/tank35/video/
+
+# 游戏运行日志
+files/k3log/
+
+# WebView 运行数据
+# app_webview/
+
+# 编译产物
+bin/
+obj/

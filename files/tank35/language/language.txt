@@ -1,0 +1,35 @@
+{
+"language":{
+"zh-Hans-CN":"cn",
+"zh-Hans":"cn",
+"zh-Hant":"tw",
+"id":"in",
+"th":"thai",
+"en":"en",
+"de":"de",
+"ko":"ko",
+"ru":"ru",
+"pt":"pt",
+"ar":"ar",
+"fr":"fr",
+"nl":"nl",
+"ja":"ja",
+"es":"es"
+},
+
+"cn" : {"key1":"舰队集结中...","key2":"战舰正在升级中...","key3":"战舰升级即将完成...","key4":"提示","key5":"系统有新版本了，请更新最新版本","key6":"温馨提示：如遇到充值问题请联系客服。","key7":"网络信号差，请检查网络环境..."},
+"tw" : {"key1":"艦隊集結中...","key2":"戰艦正在升級中...","key3":"戰艦升級即將完成...","key4":"提示","key5":"系統有新版本了，請更新最新版本","key6":"储值失败","key7":"網絡信號差，，請檢查網絡環境..."},
+"en" : {"key1":"Gathering Fleets...","key2":"Updating...","key3":"Update is finished...","key4":"Notice","key5":"There is a new version, please update our game.","key6":"Tip: Recharge failed? Contact us.","key7":"Poor connection. Please check Internet connection."},
+"in" : {"key1":"Armada sedang berkumpul…","key2":" Sedang upgrade Kapal tempur…","key3":" Upgrade Kapal tempur hampir selesai…","key4":" Tips ","key5":" Versi baru tersedia, silahkan update ke versi terbaru.","key6":" Tips: Jika menemui masalah Top up, silahkan hubungi CS.","key7":""},
+"thai" : {"key1":"กำลังรวบรวมกองทัพเรือ...","key2":"กำลังอัพเลเวลเรือรบ...","key3":"อัพเลเวลเรือรบใกล้เสร็จสิ้นแล้ว...","key4":"คำเตือน","key5":"มีเวอร์ชั่นใหม่ กรุณาอัพเดทเวอร์ชั่นล่าสุดของระบบ","key6":"ข้อเสนอแนะ: หากพบปัญหาเรื่องการเติมเงิน กรุณาติดต่อฝ่ายบริการลูกค้า"},
+"de" : {"key1":"Die Flotte sammelt sich...","key2":"Die Flotte wird verbessert...","key3":"Update ist erledigt...","key4":"Hinweis","key5":"Eine neue Version ist verfügbar! Bitte aktualisiere das Spiel.","key6":"Hinweis: Fragen beim Aufladen? Bitte Kontaktiere uns.","key7":"Schlechte Verbindung. Bitte überprüfe die Netzverbindung."},
+"ko": {"key1":"집결중…","key2":"업그레이드중…","key3":"업그레이드 완성중…","key4":"제시","key5":"새로운 버전이 있습니다.업데이트 해주시기 바랍니다.","key6":"제시:충전에 문제 발생시 고객센터에 연락주시기 바랍니다."},
+"ru": {"key1":"Флот собирается...","key2":"Военный корабль повышается...","key3":"Повышение военного корабли скоро закончится...","key4":"Подсказка","key5":"Новая версия онлайн. Пожалуйста, обновите до последней версии.","key6":"Внимание：если у вас проблемы о пополнении, пожалуйста, свяжитесь с клиентской поддержкой.","key7":"Слабый сетевой сигнал, проверьте сетевое окружение ..."},
+"pt" : {"key1":"Tanque está iniciando...","key2":"Tanque está atualizando...","key3":"Atualização.Tanque está acabado...","key4":"Dicas","key5":"O sistema tem nova versão. Por favor atualize a versão mais recente.","key6":"falha de recarga"},
+"ja" : {"key1":"艦隊集結中…","key2":"戦艦レベルアップ中…","key3":"戦艦レベルアップまもなく完了…","key4":"情報","key5":"新しいバージョンをインストールしてください。","key6":"情報：ゲーム内のバグなどは問い合わせよりご連絡ください。"},
+"fr" : {"key1":"Les flottes se rassemblent...","key2":"Les flottes se mettent à jour...","key3":"Mise à jour terminée...","key4":"Conseil","key5":"La nouvelle version est pour vous!Mettez à jour votre jeu","key6":"Conseil:Chargement échoué? Contactez-nous!","key7":"Connexion faible, veuillez vérifier votre Réseau d'Internet..."},
+"tu" : {"key1":" Tank motoru ısınıyor...","key2":" Tank geliştiriliyor...","key3":" Geliştirme işlemi tamamlanmak üzere...","key4":" Uyarı","key5":" Yeni versiyon mevcut. Lütfen güncelleme yapınız.","key6":"Ödeme başarısız!"},
+"ar" : {"key1":"الأساطيل تتجمع...","key2":"يتم تطوير الأساطيل...","key3":"انتهى التطوير...","key4":"إعلان","key5":"هناك نسخة جديدة، يرجى تحديث اللعبة للإصدار الأحدث من خلال متجر التطبيقات. لا تقم بحذف التطبيق للمحافظة على معلوماتك.","key6":"إعلان: فشل الشراء؟ الرجاء التواصل معنا","key7":"إشارة الشبكة ضعيفة ، يرجى التحقق من بيئة الشبكة"},
+"nl" : {"key1":"De Vloten verzamelen zich...","key2":" De Vloten worden geüpgraded...","key3":" Update is bijna voltooid...","key4":" Tip ","key5":" Het systeem heeft een nieuwere versie, update naar de nieuwste versie.","key6":" Tips: Tip: Opladen mislukt? Neem contact met ons op.","key7":"Het signaal is slecht. Controleer de netwerkverbinding..."},
+"es" : {"key1":"Las flotas se están reuniendo...","key2":"Las flotas están actualizando...","key3":"La actualización ha terminado...","key4":"Consejo","key5":"¡La última versión está lista para ti! Por favor, actualiza tu juego.","key6":"Consejo: ¿Falló la recarga? Por favor contáctenos.","key7":"El internet no funciona, haz un chequeo por favor..."}
+}
